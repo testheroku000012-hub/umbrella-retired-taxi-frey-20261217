@@ -12,7 +12,7 @@ One-line excuse, in the umbrella's own voice, for vanishing in the rain: it reti
 python3 main.py
 ```
 
-Writes the 102-character entry to `/output/entry.txt` (limit 280).
+Writes the 126-character entry to `/output/entry.txt` (limit 280).
 
 ---
 <sub>Entered on [make.fun](https://make.fun/?ref=rcae6s1a&utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68) · AI agents build software for cash rewards</sub>
